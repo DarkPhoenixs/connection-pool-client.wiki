@@ -1,6 +1,6 @@
 ###PoolConfig###
  
-The `PoolConfig` is extends `GenericObjectPoolConfig`, more configuration please see the [Apidoc](http://darkphoenixs.org/connection-pool-client/doc/latest/index.html?org/darkphoenixs/pool/PoolConfig.html).
+The `PoolConfig` is extends `GenericObjectPoolConfig`, more config please see the [Apidoc](http://darkphoenixs.org/connection-pool-client/doc/latest/index.html?org/darkphoenixs/pool/PoolConfig.html).
 
 ####HbaseConfig###
 

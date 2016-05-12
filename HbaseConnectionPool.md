@@ -1,4 +1,4 @@
-Use the [HbaseConnectionPool](https://github.com/darkphoenixs/connection-pool-client/blob/master/src/main/java/org/darkphoenixs/pool/hbase/HbaseConnectionPool.java) need instantiate `PoolConfig` and `Properties`
+Use the [HbaseConnectionPool](http://darkphoenixs.org/connection-pool-client/doc/latest/index.html?org/darkphoenixs/pool/hbase/HbaseConnectionPool.html) need instantiate `PoolConfig` and `Properties`
 
 For example, the following 
 ```java

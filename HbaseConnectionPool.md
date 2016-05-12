@@ -23,7 +23,7 @@ For example, the following
 		Connection conn = pool.getConnection();
 
 		/* conn getTable */
-		Table table = conn.getTable(TableName.valueOf("Your table name"));
+		Table table = conn.getTable(TableName.valueOf("TableTest"));
 
 		...
 

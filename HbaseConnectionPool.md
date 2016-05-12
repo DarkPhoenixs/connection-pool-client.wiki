@@ -33,3 +33,5 @@ For example, the following
 		/* pool returnConnection */
 		pool.returnConnection(conn);
 ```
+
+_More configs see the [Configuration wiki](https://github.com/DarkPhoenixs/connection-pool-client/wiki/Configuration#hbaseconfig)._

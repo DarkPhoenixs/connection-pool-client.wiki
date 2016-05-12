@@ -1,4 +1,4 @@
-Use the [KafkaConnectionPool](https://github.com/darkphoenixs/connection-pool-client/blob/master/src/main/java/org/darkphoenixs/pool/kafka/KafkaConnectionPool.java) need instantiate `PoolConfig` and `Properties`
+Use the [KafkaConnectionPool](http://darkphoenixs.org/connection-pool-client/doc/latest/index.html?org/darkphoenixs/pool/kafka/KafkaConnectionPool.html) need instantiate `PoolConfig` and `Properties`
 
 For example, the following 
 ```java

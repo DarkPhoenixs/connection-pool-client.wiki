@@ -4,7 +4,7 @@ The `PoolConfig` is extends `GenericObjectPoolConfig`, more config please see th
 
 ####HbaseConfig###
 
-The `HbaseConfig` is Hbase properties helper as follow, more configuration please see the [Hbase doc](http://hbase.apache.org/book.html#hbase_default_configurations).
+The `HbaseConfig` is Hbase properties helper as follow, more config please see the [Hbase doc](http://hbase.apache.org/book.html#hbase_default_configurations).
 ```java
 
 	public static final String ZOOKEEPER_QUORUM_PROPERTY = "hbase.zookeeper.quorum";
@@ -18,7 +18,7 @@ The `HbaseConfig` is Hbase properties helper as follow, more configuration pleas
 
 ####KafkaConfig###
 
-The `KafkaConfig` is Kafka properties helper as follow, more configuration please see the [Kafka doc](http://kafka.apache.org/082/documentation.html#producerconfigs).
+The `KafkaConfig` is Kafka properties helper as follow, more config please see the [Kafka doc](http://kafka.apache.org/082/documentation.html#producerconfigs).
 ```java
 
 	public static final String BROKERS_LIST_PROPERTY = "metadata.broker.list";
@@ -49,3 +49,42 @@ The `RedisConfig` is Redis properties helper as follow.
 
 	public static final String CLIENTNAME_PROPERTY = "clientName";
 ```
+
+####JdbcConfig###
+
+The `JdbcConfig` is Jdbc properties helper as follow.
+```java
+
+	public static final String DRIVER_CLASS_PROPERTY = "driverClass";
+
+	public static final String JDBC_URL_PROPERTY = "jdbcUrl";
+
+	public static final String JDBC_USERNAME_PROPERTY = "username";
+
+	public static final String JDBC_PASSWORD_PROPERTY = "password";
+```
+
+####SocketConfig###
+
+The `SocketConfig` is Socket properties helper as follow.
+```java
+
+	public static final String ADDRESS_PROPERTY = "address";
+
+	public static final String RECE_BUFFERSIZE_PROPERTY = "receiveBufferSize";
+
+	public static final String SEND_BUFFERSIZE_PROPERTY = "sendBufferSize";
+
+	public static final String CONN_TIMEOUT_PROPERTY = "connectionTimeout";
+
+	public static final String SO_TIMEOUT_PROPERTY = "soTimeout";
+
+	public static final String LINGER_PROPERTY = "linger";
+
+	public static final String KEEPALIVE_PROPERTY = "keepAlive";
+
+	public static final String TCPNODELAY_PROPERTY = "tcpNoDelay";
+
+	public static final String PERFORMANCE_PROPERTY = "performance";
+```
+

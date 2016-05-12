@@ -27,3 +27,5 @@ For example, the following
 		/* pool returnConnection */
 		pool.returnConnection(jedis);
 ```
+
+_More configs see the [Configuration wiki](https://github.com/DarkPhoenixs/connection-pool-client/wiki/Configuration#redisconfig)._

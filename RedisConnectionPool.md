@@ -1,4 +1,4 @@
-Use the [RedisConnectionPool](https://github.com/darkphoenixs/connection-pool-client/blob/master/src/main/java/org/darkphoenixs/pool/redis/RedisConnectionPool.java) need instantiate `PoolConfig` and `Properties`
+Use the [RedisConnectionPool](http://darkphoenixs.org/connection-pool-client/doc/latest/index.html?org/darkphoenixs/pool/redis/RedisConnectionPool.html) need instantiate `PoolConfig` and `Properties`
 
 For example, the following 
 ```java

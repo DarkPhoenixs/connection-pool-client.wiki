@@ -1,4 +1,4 @@
-Use the [JdbcConnectionPool](https://github.com/darkphoenixs/connection-pool-client/blob/master/src/main/java/org/darkphoenixs/pool/jdbc/JdbcConnectionPool.java) need instantiate `PoolConfig` and `Properties`
+Use the [JdbcConnectionPool](http://darkphoenixs.org/connection-pool-client/doc/latest/index.html?org/darkphoenixs/pool/jdbc/JdbcConnectionPool.html) need instantiate `PoolConfig` and `Properties`
 
 For example, the following 
 ```java

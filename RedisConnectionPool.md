@@ -24,6 +24,6 @@ For example, the following
 			
 		...
 		
-		/* pool getConnection */
+		/* pool returnConnection */
 		pool.returnConnection(jedis);
 ```

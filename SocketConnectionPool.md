@@ -1,4 +1,4 @@
-Use the [SocketConnectionPool](https://github.com/darkphoenixs/connection-pool-client/blob/master/src/main/java/org/darkphoenixs/pool/socket/SocketConnectionPool.java) need instantiate `PoolConfig` and `Properties`
+Use the [SocketConnectionPool](http://darkphoenixs.org/connection-pool-client/doc/latest/index.html?org/darkphoenixs/pool/socket/SocketConnectionPool.html) need instantiate `PoolConfig` and `Properties`
 
 For example, the following 
 ```java

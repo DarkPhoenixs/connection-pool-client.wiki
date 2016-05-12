@@ -1,10 +1,10 @@
 ###PoolConfig###
  
-The `PoolConfig` is extends `GenericObjectPoolConfig`, more config please see the [Apidoc](http://darkphoenixs.org/connection-pool-client/doc/latest/index.html?org/darkphoenixs/pool/PoolConfig.html).
+The `PoolConfig` is extends `GenericObjectPoolConfig`, more configs please see the [Apidoc](http://darkphoenixs.org/connection-pool-client/doc/latest/index.html?org/darkphoenixs/pool/PoolConfig.html).
 
 ####HbaseConfig###
 
-The `HbaseConfig` is Hbase properties helper as follow, more config please see the [Hbase doc](http://hbase.apache.org/book.html#hbase_default_configurations).
+The `HbaseConfig` is Hbase properties helper as follow, more configs please see the [Hbase doc](http://hbase.apache.org/book.html#hbase_default_configurations).
 ```java
 
 	public static final String ZOOKEEPER_QUORUM_PROPERTY = "hbase.zookeeper.quorum";
@@ -18,7 +18,7 @@ The `HbaseConfig` is Hbase properties helper as follow, more config please see t
 
 ####KafkaConfig###
 
-The `KafkaConfig` is Kafka properties helper as follow, more config please see the [Kafka doc](http://kafka.apache.org/082/documentation.html#producerconfigs).
+The `KafkaConfig` is Kafka properties helper as follow, more configs please see the [Kafka doc](http://kafka.apache.org/082/documentation.html#producerconfigs).
 ```java
 
 	public static final String BROKERS_LIST_PROPERTY = "metadata.broker.list";

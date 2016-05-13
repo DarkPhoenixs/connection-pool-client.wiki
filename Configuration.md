@@ -4,7 +4,7 @@ The `PoolConfig` is extends `GenericObjectPoolConfig`, more configs please see t
 
 ####HbaseConfig###
 
-The `HbaseConfig` is Hbase properties helper as follow, more configs please see the [Hbase doc](http://hbase.apache.org/book.html#hbase_default_configurations).
+The `HbaseConfig` is Hbase properties helper as follow, other configs please see the [Hbase doc](http://hbase.apache.org/book.html#hbase_default_configurations).
 ```java
 
 	public static final String ZOOKEEPER_QUORUM_PROPERTY = "hbase.zookeeper.quorum";
@@ -18,7 +18,7 @@ The `HbaseConfig` is Hbase properties helper as follow, more configs please see 
 
 ####KafkaConfig###
 
-The `KafkaConfig` is Kafka properties helper as follow, more configs please see the [Kafka doc](http://kafka.apache.org/082/documentation.html#producerconfigs).
+The `KafkaConfig` is Kafka properties helper as follow, other configs please see the [Kafka doc](http://kafka.apache.org/082/documentation.html#producerconfigs).
 ```java
 
 	public static final String BROKERS_LIST_PROPERTY = "metadata.broker.list";

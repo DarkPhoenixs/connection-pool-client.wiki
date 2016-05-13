@@ -4,4 +4,6 @@
   Support Kafka, Hbase, Redis, RMDB and Socket.
   Apply to interact with external systems in the Stream Computing.
 
+![image](http://darkphoenixs.org/connection-pool-client/uml/framework.png)
+
 _Quick start on User Guide._

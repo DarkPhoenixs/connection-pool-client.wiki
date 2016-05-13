@@ -28,4 +28,4 @@ For example, the following
 		pool.returnConnection(jedis);
 ```
 
-_More configs see the [Configuration wiki](https://github.com/DarkPhoenixs/connection-pool-client/wiki/Configuration#redisconfig)._
+_Also provides Master-Slave pool and Clusting pool, see [RedisSentinelConnPool](http://darkphoenixs.org/connection-pool-client/doc/latest/index.html?org/darkphoenixs/pool/redis/RedisSentinelConnPool.html) and [RedisShardedConnPool](http://darkphoenixs.org/connection-pool-client/doc/latest/index.html?org/darkphoenixs/pool/redis/RedisShardedConnPool.html), more configs see the [Configuration wiki](https://github.com/DarkPhoenixs/connection-pool-client/wiki/Configuration#redisconfig)._

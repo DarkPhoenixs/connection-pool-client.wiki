@@ -7,6 +7,7 @@
   *  [JdbcConnectionPool](https://github.com/DarkPhoenixs/connection-pool-client/wiki/JdbcConnectionPool)
   *  [SocketConnectionPool](https://github.com/DarkPhoenixs/connection-pool-client/wiki/SocketConnectionPool)
 * API Docs
+  *  [1.2.4](http://darkphoenixs.org/connection-pool-client/doc/v1.2.4/)
   *  [1.2.3](http://darkphoenixs.org/connection-pool-client/doc/v1.2.3/)
   *  [1.2.2](http://darkphoenixs.org/connection-pool-client/doc/v1.2.2/)
   *  [1.2.1](http://darkphoenixs.org/connection-pool-client/doc/v1.2.1/)

@@ -1,8 +1,8 @@
-###PoolConfig###
+### PoolConfig ###
  
 The `PoolConfig` is extends `GenericObjectPoolConfig`, more configs please see the [Apidoc](http://darkphoenixs.org/connection-pool-client/doc/latest/index.html?org/darkphoenixs/pool/PoolConfig.html).
 
-####HbaseConfig###
+#### HbaseConfig ###
 
 The `HbaseConfig` is Hbase properties helper as follow, other configs please see the [Hbase doc](http://hbase.apache.org/book.html#hbase_default_configurations).
 ```java
@@ -16,7 +16,7 @@ The `HbaseConfig` is Hbase properties helper as follow, other configs please see
 	public static final String ROOTDIR_PROPERTY = "hbase.rootdir";
 ```
 
-####KafkaConfig###
+#### KafkaConfig ###
 
 The `KafkaConfig` is Kafka properties helper as follow, other configs please see the [Kafka doc](http://kafka.apache.org/082/documentation.html#producerconfigs).
 ```java
@@ -32,7 +32,7 @@ The `KafkaConfig` is Kafka properties helper as follow, other configs please see
 	public static final String BATCH_NUMBER_PROPERTY = "batch.num.messages";
 ```
 
-####RedisConfig###
+#### RedisConfig ###
 
 The `RedisConfig` is Redis properties helper as follow.
 ```java
@@ -50,7 +50,7 @@ The `RedisConfig` is Redis properties helper as follow.
 	public static final String CLIENTNAME_PROPERTY = "clientName";
 ```
 
-####JdbcConfig###
+#### JdbcConfig ###
 
 The `JdbcConfig` is Jdbc properties helper as follow.
 ```java
@@ -64,7 +64,7 @@ The `JdbcConfig` is Jdbc properties helper as follow.
 	public static final String JDBC_PASSWORD_PROPERTY = "password";
 ```
 
-####SocketConfig###
+#### SocketConfig ###
 
 The `SocketConfig` is Socket properties helper as follow.
 ```java

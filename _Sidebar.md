@@ -6,7 +6,10 @@
   *  [RedisConnectionPool](https://github.com/DarkPhoenixs/connection-pool-client/wiki/RedisConnectionPool)
   *  [JdbcConnectionPool](https://github.com/DarkPhoenixs/connection-pool-client/wiki/JdbcConnectionPool)
   *  [SocketConnectionPool](https://github.com/DarkPhoenixs/connection-pool-client/wiki/SocketConnectionPool)
+  *  [HttpConnectionPool](https://github.com/DarkPhoenixs/connection-pool-client/wiki/HttpConnectionPool)
 * API Docs
+  *  [1.2.7](http://darkphoenixs.org/connection-pool-client/doc/v1.2.7/)
+  *  [1.2.6](http://darkphoenixs.org/connection-pool-client/doc/v1.2.6/)
   *  [1.2.5](http://darkphoenixs.org/connection-pool-client/doc/v1.2.5/)
   *  [1.2.4](http://darkphoenixs.org/connection-pool-client/doc/v1.2.4/)
   *  [1.2.3](http://darkphoenixs.org/connection-pool-client/doc/v1.2.3/)

@@ -87,3 +87,23 @@ The `SocketConfig` is Socket properties helper as follow.
 
 	String PERFORMANCE_PROPERTY = "performance";
 ```
+
+#### HttpConfig ###
+
+The `HttpConfig` is Http properties helper as follow.
+```java
+
+    String PROXY_HOST_PROPERTY = "proxyHost";
+
+    String PROXY_PORT_PROPERTY = "proxyPort";
+
+    String HTTP_URL_PROPERTY = "httpUrl";
+
+    String HTTP_METHOD_PROPERTY = "httpMethod";
+
+    String CONNECT_TIMEOUT_PROPERTY = "connectTimeout";
+
+    String READ_TIMEOUT_PROPERTY = "readTimeout";
+
+    String HTTP_HEADER_PROPERTY = "httpHeader";
+```
